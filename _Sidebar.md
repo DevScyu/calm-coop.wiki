@@ -11,6 +11,8 @@
 * [[Compatibility]]
 * [[Console commands|Console-commands]]
 * [[Troubleshooting]]
+* [[Changes from SRMP 1525|Changes-from-SRMP-1525]]
+* [[Building from source|Building-from-source]]
 * [[Credits]]
 
 **Links**

@@ -1,0 +1,13 @@
+What calm-coop changes compared with SRMP 1525, the version it was forked from.
+
+* When the guest quits, the host's world stays intact. Before, the host deleted every slime and object.
+* Slimes make plorts when the other player feeds them. Before, the food was eaten and nothing came out.
+* Drones no longer get stuck or freeze in mid-air. Only the drone's owner runs it, and a watchdog restarts a drone that stalls.
+* Personal and plot upgrades are re-sent every one to two minutes, so an upgrade lost to a dropped packet arrives later.
+* Gordos eat food that nobody owns.
+* The host's save is backed up when hosting starts and every 10 minutes, to `SRMP\Backups\<save name>\`. The last 30 copies are kept.
+* The guest's throwaway copy of the host's world is never saved, so the guest's Continue button still opens their own game.
+* Multiplayer has its own screen in the main and pause menus, built from the game's own UI and usable with a controller. Joined games are remembered under **Recent games**.
+* There's no port to type. The host uses UDP 16500, or the next free port up to 16509, and asks the router to open it through UPnP. Guests join with an IP address alone.
+
+The build number is **15251**. SRMP lets players connect only when their build numbers match, so unpatched 1525 players can't join a calm-coop game by mistake.
