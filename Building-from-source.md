@@ -19,9 +19,10 @@ Debug builds include a test harness (`SRMP/Debug/AutoTest.cs`) that lets one PC 
 | Option | Effect |
 |---|---|
 | `-srmp-user NAME` | Username for this run (not saved) |
+| `-srmp-uuid GUID` | Player ID for this run (not saved), to test several guests |
 | `-srmp-host PORT\|auto` / `-srmp-save GAME` | Load a save from the main menu and host it (`auto` picks the first free port from 16500) |
 | `-srmp-join IP[:PORT]` | Join from the main menu (without a port, find the host on 16500–16509) |
-| `-srmp-cmdfile PATH` | Poll a file for test commands (`spawn`, `feed`, `upgrade`, `drones`, `count`, `join`, `upnp`, `pause`, `ui`, `nav`, `submit`, `cancel`, `press`, `confirm`, `menu`, `quit` and more) |
+| `-srmp-cmdfile PATH` | Poll a file for test commands (`spawn`, `feed`, `upgrade`, `drones`, `count`, `vac`, `vacset`, `join`, `upnp`, `pause`, `ui`, `nav`, `submit`, `cancel`, `press`, `confirm`, `menu`, `quit` and more) |
 | `-srmp-lag MS` / `-srmp-loss FRACTION` | Simulate an internet link |
 
 Results are written to the game log with the prefix `[AUTOTEST]`.

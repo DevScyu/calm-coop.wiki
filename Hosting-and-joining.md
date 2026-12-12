@@ -1,5 +1,6 @@
 > [!NOTE]
 > Build 15251, the latest release, has no Multiplayer button yet. It uses a grey SRMP window at the top right of the menu instead, and asks for port `16500` when hosting and joining.
+> It also doesn't keep a guest's vacpack between visits.
 
 One player hosts: their save is the shared world, and progress is saved only on their computer. Everyone else joins as a guest. A guest's own saves aren't touched.
 
@@ -49,6 +50,15 @@ If no game answers within a few seconds, you get "No game found at" the address.
 Games you've joined are listed under **Recent games**, so next time it's one press.
 
 To leave a game as a guest, press Esc, open **Multiplayer** and press **Leave game**.
+
+## What a guest keeps
+
+The host's save remembers each guest separately. When you rejoin the same host's world, even after the host has restarted the game, you get back:
+
+* what was in your vacpack
+* where you were standing
+
+Money, upgrades, keys and the map belong to the shared world, so every player has the same ones. Nothing from the host's world is written into your own saves.
 
 ## Playing over the internet
 
