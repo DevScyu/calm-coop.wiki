@@ -12,7 +12,7 @@ Something is blocking the connection. Check that:
 
 ## "Version mismatch"
 
-The two players have different releases. Both install the [latest release](https://github.com/DevScyu/calm-coop/releases/latest). The number in the message is the host's join number, so it won't match the "SRMP v" number on the Multiplayer screen.
+The two players have different releases. Both install the [latest release](https://github.com/DevScyu/calm-coop/releases/latest). The number in the message is the host's join number, not the version on the Multiplayer screen.
 
 ## "Someone with that UUID already online"
 
@@ -44,6 +44,6 @@ The install is probably broken, for example an SRML build mixed with a Standalon
 
 ## There's no Multiplayer button
 
-Check the install (see [[Installing]]). Build 15251 has no button: it shows a grey SRMP window at the top right instead, and F4 shows or hides it.
+Check the install (see [[Installing]]).
 
 If the Multiplayer button is missing but the mod loaded, press F4 on the main menu for the old SRMP window, and report the bug with your `output_log.txt`.

@@ -1,14 +1,10 @@
-> [!NOTE]
-> Build 15251, the latest release, has no Multiplayer button yet. It uses a grey SRMP window at the top right of the menu instead, and asks for port `16500` when hosting and joining.
-> It also loses a guest's vacpack when they leave and rejoin.
-
 One player hosts: their save is the shared world, and progress is saved only on their computer. Everyone else joins as a guest. A guest's own saves aren't touched.
 
 Everything here is in the **Multiplayer** screen: on the main menu it's the button under **Load**, and in a game it's in the pause menu. It works with a controller.
 
 ![The Multiplayer screen on the main menu](images/multiplayer-home.jpg)
 
-Both players need the same release. The bottom of the Multiplayer screen shows the build you have, for example "SRMP v15251", but a later release can have the same build number and still not join an earlier one.
+Both players need the same release. The bottom of the Multiplayer screen shows the version you have, for example "calm-coop 0.2.0".
 
 ## Your name
 

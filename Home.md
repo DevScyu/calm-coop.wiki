@@ -17,4 +17,4 @@ calm-coop is a fork of SRMP, the multiplayer mod for Slime Rancher 1. It picks u
 * [[Building from source|Building-from-source]]: for contributors, with the two-instance test harness.
 * [[Credits]]
 
-Both players need the same release, and players on different releases can't connect. The Multiplayer screen shows your build as "SRMP v" and a number (in build 15251, at the top of the grey SRMP window).
+Both players need the same release, and players on different releases can't connect. The Multiplayer screen shows your version, for example "calm-coop 0.2.0".

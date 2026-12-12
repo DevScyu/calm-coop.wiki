@@ -28,7 +28,7 @@ This replaces one game file and adds a `Mods` folder. Don't put other mods in `M
 
 ## 4. Check it works
 
-Start the game. On Windows a black console window also opens and may take focus; the game is still running behind it. The main menu has a new **Multiplayer** button under **Load**. Build 15251 shows a grey **SRMP** window at the top right instead.
+Start the game. On Windows a black console window also opens and may take focus; the game is still running behind it. The main menu has a new **Multiplayer** button under **Load**.
 
 You get a name like "Rancher1234". To pick your own, open **Multiplayer > Change name**. It's the name other players see.
 

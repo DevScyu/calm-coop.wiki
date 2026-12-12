@@ -1,6 +1,3 @@
-> [!NOTE]
-> Build 15251, the latest release, has no Multiplayer button yet. It uses a grey SRMP window at the top right of the menu instead, and asks for port `16500` when hosting and joining.
-
 A friend outside your home network needs a direct way to reach the host's game. Usually the mod sets that up for you. If it can't, forward a port on your router by hand, or put both computers on a virtual LAN.
 
 ## Automatic (UPnP)
@@ -14,8 +11,6 @@ When you start hosting, the mod asks your router to open the hosting port, using
 * **"Opening a port on your router is turned off."** You turned it off with the **Open a port on my router (UPnP)** button in the pause menu's Multiplayer screen before hosting. Turn it back on, or use an option below.
 
 The port stays open for an hour at a time, renewed every 30 minutes while you host, and is closed again when you stop hosting or quit the game.
-
-Build 15251 doesn't do this yet: use one of the options below.
 
 ## Use a virtual LAN (Tailscale)
 
