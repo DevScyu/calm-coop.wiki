@@ -1,6 +1,6 @@
 > [!NOTE]
 > Build 15251, the latest release, has no Multiplayer button yet. It uses a grey SRMP window at the top right of the menu instead, and asks for port `16500` when hosting and joining.
-> It also doesn't keep a guest's vacpack between visits.
+> It also loses a guest's vacpack when they leave and rejoin.
 
 One player hosts: their save is the shared world, and progress is saved only on their computer. Everyone else joins as a guest. A guest's own saves aren't touched.
 
