@@ -11,4 +11,4 @@ What calm-coop changes compared with SRMP 1525, the version it was forked from.
 * Multiplayer has its own screen in the main and pause menus, built from the game's own UI and usable with a controller. Joined games are remembered under **Recent games**.
 * There's no port to type. The host uses UDP 16500, or the next free port up to 16509, and asks the router to open it through UPnP. Guests join with an IP address alone.
 
-The build number is **15251**. SRMP lets players connect only when their build numbers match, so unpatched 1525 players can't join a calm-coop game by mistake.
+The build number is **15251**. SRMP lets players connect only when they have the same release, so unpatched 1525 players can't join a calm-coop game by mistake.

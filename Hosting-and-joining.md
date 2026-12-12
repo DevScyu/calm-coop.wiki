@@ -8,7 +8,7 @@ Everything here is in the **Multiplayer** screen: on the main menu it's the butt
 
 ![The Multiplayer screen on the main menu](images/multiplayer-home.jpg)
 
-Both players need the same build. It's shown at the bottom of the Multiplayer screen, for example "SRMP v15251".
+Both players need the same release. The bottom of the Multiplayer screen shows the build you have, for example "SRMP v15251", but a later release can have the same build number and still not join an earlier one.
 
 ## Your name
 

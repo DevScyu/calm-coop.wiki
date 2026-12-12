@@ -8,11 +8,11 @@ Something is blocking the connection. Check that:
 
 * the address is right (for players outside your network, see [[Playing over the internet|Playing-over-the-internet]]). "No game found at" means nothing answered on ports 16500 to 16509 at that address;
 * the host allowed Slime Rancher through the Windows firewall, or allows it now under **Windows Security > Firewall > Allow an app through firewall**;
-* both players have the same build number, shown at the bottom of the Multiplayer screen ("SRMP v" and a number). Different builds can't connect.
+* both players have the same release installed. Different releases can't connect.
 
 ## "Version mismatch"
 
-The two players have different builds. Both install the [latest release](https://github.com/DevScyu/calm-coop/releases/latest).
+The two players have different releases. Both install the [latest release](https://github.com/DevScyu/calm-coop/releases/latest). The number in the message is the host's join number, so it won't match the "SRMP v" number on the Multiplayer screen.
 
 ## "Someone with that UUID already online"
 
