@@ -6,7 +6,7 @@ What calm-coop changes compared with SRMP 1525, the version it was forked from.
 * Personal and plot upgrades are re-sent every one to two minutes, so an upgrade lost to a dropped packet arrives later.
 * Gordos eat food that nobody owns.
 * The host's save is backed up when hosting starts and every 10 minutes, to `SRMP\Backups\<save name>\`. The last 30 copies are kept.
-* The host's save keeps each guest's vacpack, so a guest gets back what was in it when they rejoin, even after the host restarts. Before, a guest started with an empty vacpack every time.
+* The host's save keeps each guest's vacpack, so a guest gets back what was in it when they rejoin, even after the host restarts. Before, a guest who left and rejoined found it empty. A vacpack that build 15251 saved on the guest's computer is moved to the host the first time that guest joins after updating.
 * The guest's throwaway copy of the host's world is never saved, so the guest's Continue button still opens their own game.
 * Multiplayer has its own screen in the main and pause menus, built from the game's own UI and usable with a controller. Joined games are remembered under **Recent games**.
 * There's no port to type. The host uses UDP 16500, or the next free port up to 16509, and asks the router to open it through UPnP. Guests join with an IP address alone.
