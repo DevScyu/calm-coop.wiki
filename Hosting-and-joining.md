@@ -6,10 +6,14 @@ Everyone needs a username set (see [[Installing]]) and the same build number.
 
 1. Load any save from the main menu.
 2. Press Esc. The SRMP window appears at the top right.
-3. Leave the port at `16500` and click **Host**.
+3. Click **Host**.
 4. If Windows asks whether to let Slime Rancher through the firewall, allow it.
 
-![The SRMP window in the pause menu, ready to host](images/srmp-use-host.jpg)
+The game hosts on UDP port 16500. If that port is busy, for example because another copy of the game is hosting on the same computer, it uses the next free port up to 16509. The SRMP window shows which port it got.
+
+It also asks your router to open the port, so friends outside your home network can join. The SRMP window says whether that worked. See [[Playing over the internet|Playing-over-the-internet]].
+
+In build 15251 the SRMP window still has a port box: leave it at `16500`.
 
 The host's save is backed up when hosting starts and every 10 minutes, to `SRMP\Backups\<save name>\` in the game folder. The last 30 copies are kept.
 
@@ -22,9 +26,11 @@ Stay on the main menu and open the SRMP window. Under **Games in the same Networ
 If the game doesn't show up, join by IP address:
 
 1. The host finds their local IP address. On Windows, run `ipconfig` in a command prompt and look for "IPv4 Address". On Linux, run `ip a`. It usually starts with `192.168.` or `10.`.
-2. The guest types that address and port `16500` into the SRMP window and clicks **Connect**.
+2. The guest types that address into the SRMP window and clicks **Connect**. There's no port to type: the game looks for the host on ports 16500 to 16509 and joins the one that answers. Typing `address:port` still works.
 
-![Joining by IP address](images/srmp-use-join-local-ip.jpg)
+If no game answers within a few seconds, the window says "No game found at" the address. Check the address, and that the host has clicked **Host**.
+
+In build 15251, type the port `16500` as well.
 
 ## Playing over the internet
 

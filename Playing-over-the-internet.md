@@ -1,4 +1,16 @@
-A friend outside your home network needs a direct way to reach the host's game. There are two ways to give them one: open a port on the host's router, or put both computers on a virtual LAN. A virtual LAN needs no router changes and works behind any router, so try it first if port forwarding sounds like a chore.
+A friend outside your home network needs a direct way to reach the host's game. Usually the mod sets that up for you. If it can't, forward a port on your router by hand, or put both computers on a virtual LAN.
+
+## Automatic (UPnP)
+
+When you start hosting, the mod asks your router to open the hosting port, using UPnP. The SRMP window shows the result:
+
+* **"Friends can join over the internet."** It worked. Press **Show public address** and send that address to your friends. They type it into the IP address box and press **Connect**.
+* **"Your router didn't open the port."** UPnP is turned off in the router's settings, or the router doesn't support it. Use one of the options below.
+* **"Opening a port on your router is turned off."** You turned it off with the **Open a port on my router (UPnP)** button before hosting. Turn it back on, or use an option below.
+
+The port stays open for an hour at a time, renewed every 30 minutes while you host, and is closed again when you stop hosting or quit the game.
+
+Build 15251 doesn't do this yet: use one of the options below, with port `16500`.
 
 ## Use a virtual LAN (Tailscale)
 
@@ -7,13 +19,13 @@ Tailscale connects your computers over a private network.
 1. Both players install Tailscale and sign in.
 2. Put both computers on the same Tailscale network: invite your friend to yours, or share the host computer with them from the Tailscale admin console.
 3. In the Tailscale app on the host computer, copy its Tailscale IP address. It starts with `100.`.
-4. The host starts hosting. The guest types the host's Tailscale address and port `16500` into the SRMP window and clicks **Connect**.
+4. The host starts hosting. The guest types the host's Tailscale address into the SRMP window and clicks **Connect**.
 
 ZeroTier works the same way: use the address it gives the host computer. Hamachi and Radmin also work, but they limit traffic, which can make players invisible or fall through the map (see [[Troubleshooting]]).
 
 ## Forward a port on the router
 
-The game uses UDP port 16500. Forward it to the host computer, then friends join with the host's **public address**.
+The game uses UDP ports 16500 to 16509: 16500 normally, and the next free one if 16500 is busy. Forward the whole range to the host computer, then friends join with the host's **public address**.
 
 ### Find your router's address
 
@@ -32,7 +44,7 @@ The game uses UDP port 16500. Forward it to the host computer, then friends join
 
 3. Find the port forwarding section. It may be called "NAT", "Port Forward" or "Virtual Server". Add a rule:
    * Protocol: **UDP**
-   * External port and internal port: **16500** (to cover later builds, forward **16500 to 16509**)
+   * External and internal ports: **16500 to 16509**
    * IP address: the host computer's local IP address (see [[Hosting and joining|Hosting-and-joining]])
    * Enabled: yes
 
@@ -43,29 +55,12 @@ The game uses UDP port 16500. Forward it to the host computer, then friends join
 
 ### Join
 
-Your public address is shown on your router's status page, often as "WAN IP" or "Internet IP". A site such as [whatismyipaddress.com](https://whatismyipaddress.com) shows it too. Friends type it and port `16500` into the SRMP window.
-
-![Joining with a public address](images/srmp-use-join-public-ip.jpg)
+Your public address is shown on your router's status page, often as "WAN IP" or "Internet IP". A site such as [whatismyipaddress.com](https://whatismyipaddress.com) shows it too. Friends type it into the SRMP window.
 
 If it doesn't work, check the port is open with a port checker such as [portchecker.co](https://portchecker.co) while you're hosting. Turn off any VPN on the host computer: it changes the public address to one you can't forward.
 
-### Opening the port with UPnP instead
-
-If UPnP is on in your router, a program can open the port for you, with no router login. [PortMapper](https://github.com/kaklakariada/portmapper/releases) does this (it needs Java).
-
-1. Turn off any VPN. Run PortMapper and click **Connect** in the Router box. When it works, "External address" and "Internal address" show IP addresses. If not, try another "UPnP library" under **PortMapper Settings** (not the dummy one). If none work, UPnP is off in your router.
-2. Click **Create** under "Port mapping presets". Give it a description, tick **Use local host**, click **Add** and set protocol UDP with internal and external port `16500`. Click **Save**, then **Use**.
-3. Start hosting. Friends join with your external address and port `16500`.
-
-![Connecting PortMapper to the router](images/srmp-use-portmapper-connect.jpg)
-![Creating the mapping](images/srmp-use-portmapper-mapping.jpg)
-
-Most routers drop these mappings when they restart. If UPnP is off on your router, it's safer to leave it off and forward the port by hand: any program on your network can open ports through UPnP without a password.
+If UPnP is off on your router, it's safer to leave it off and forward the ports by hand: any program on your network can open ports through UPnP without a password.
 
 ## When port forwarding can't work
 
 Some internet providers put many customers behind one shared public address. This is called carrier-grade NAT (CGNAT). You can't forward a port on an address that isn't yours. Signs of it: the WAN address on your router's status page differs from the one whatismyipaddress.com shows, or it starts with `100.64` to `100.127`. Use Tailscale instead.
-
-## Coming in the next build
-
-The next calm-coop build opens the port for you through UPnP when you host, and guests only need the host's IP address, with no port. The host panel then says "Friends can join over the internet" and has a button to show your public address. If it says only people on your home network can join, the router didn't open the port: use one of the options above. That build uses ports 16500 to 16509.

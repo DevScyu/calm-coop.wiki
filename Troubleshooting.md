@@ -6,7 +6,7 @@ When reporting a bug, say who was hosting and what each player did, and attach b
 
 Something is blocking the connection. Check that:
 
-* the address and port are right (for players outside your network, see [[Playing over the internet|Playing-over-the-internet]]);
+* the address is right (for players outside your network, see [[Playing over the internet|Playing-over-the-internet]]). "No game found at" means nothing answered on ports 16500 to 16509 at that address;
 * the host allowed Slime Rancher through the Windows firewall, or allows it now under **Windows Security > Firewall > Allow an app through firewall**;
 * both players have the same build number at the top of the SRMP window. Different builds can't connect.
 
