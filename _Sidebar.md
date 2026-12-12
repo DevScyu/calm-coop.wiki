@@ -1,3 +1,5 @@
+<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/wiki/DevScyu/calm-coop/images/calm-coop-symbol.png" alt="calm-coop" width="64"></a></p>
+
 **[[Home]]**
 
 **Getting started**
