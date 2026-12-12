@@ -4,6 +4,8 @@ A friend outside your home network needs a direct way to reach the host's game. 
 
 When you start hosting, the mod asks your router to open the hosting port, using UPnP. The SRMP window shows the result:
 
+![The SRMP window after the router opened the port](images/host-panel-upnp-open.jpg)
+
 * **"Friends can join over the internet."** It worked. Press **Show public address** and send that address to your friends. They type it into the IP address box and press **Connect**.
 * **"Your router didn't open the port."** UPnP is turned off in the router's settings, or the router doesn't support it. Use one of the options below.
 * **"Opening a port on your router is turned off."** You turned it off with the **Open a port on my router (UPnP)** button before hosting. Turn it back on, or use an option below.
