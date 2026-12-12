@@ -8,7 +8,7 @@ Something is blocking the connection. Check that:
 
 * the address is right (for players outside your network, see [[Playing over the internet|Playing-over-the-internet]]). "No game found at" means nothing answered on ports 16500 to 16509 at that address;
 * the host allowed Slime Rancher through the Windows firewall, or allows it now under **Windows Security > Firewall > Allow an app through firewall**;
-* both players have the same build number at the top of the SRMP window. Different builds can't connect.
+* both players have the same build number, shown at the bottom of the Multiplayer screen ("SRMP v" and a number). Different builds can't connect.
 
 ## "Version mismatch"
 
@@ -42,6 +42,8 @@ This is usually a slow or limited connection. The mod sends a lot of data, espec
 
 The install is probably broken, for example an SRML build mixed with a Standalone build, or two builds installed on top of each other. Delete the `Mods` folder, verify the game files in your launcher (or reinstall the game and delete any leftover files in its folder), then install calm-coop again.
 
-## The SRMP window doesn't show
+## There's no Multiplayer button
 
-Press F4 on the main menu. If it still doesn't show, check the install (see [[Installing]]).
+Check the install (see [[Installing]]). Build 15251 has no button: it shows a grey SRMP window at the top right instead, and F4 shows or hides it.
+
+If the Multiplayer button is missing but the mod loaded, press F4 on the main menu for the old SRMP window, and report the bug with your `output_log.txt`.

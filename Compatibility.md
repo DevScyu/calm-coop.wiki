@@ -13,7 +13,7 @@ calm-coop itself is tested on Steam for Windows. The other entries come from SRM
 
 Players on different stores can play together: the mod connects by IP address and doesn't use Steam.
 
-On Linux and Mac, if the text in the SRMP window is missing, install the Microsoft Arial font.
+On Linux and Mac, if text in the mod's menus is missing, install the Microsoft Arial font.
 
 ## Other mods
 

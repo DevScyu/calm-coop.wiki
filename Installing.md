@@ -28,13 +28,13 @@ This replaces one game file and adds a `Mods` folder. Don't put other mods in `M
 
 ## 4. Check it works
 
-Start the game. On Windows a black console window also opens and may take focus; the game is still running behind it. On the main menu, a grey **SRMP** window appears at the top right. If it doesn't, press F4.
+Start the game. On Windows a black console window also opens and may take focus; the game is still running behind it. The main menu has a new **Multiplayer** button under **Load**. Build 15251 shows a grey **SRMP** window at the top right instead.
 
-Click **Change Username** and pick a name. It can use letters, numbers and `_`, and is the name other players see.
+You get a name like "Rancher1234". To pick your own, open **Multiplayer > Change name**. It's the name other players see.
 
 ## Linux
 
-Get the game running without the mod first: on Steam use Proton, and for Epic or GOG use Lutris or Heroic Games Launcher. Then install exactly as above. If the text in the SRMP window is missing, install the Microsoft Arial font.
+Get the game running without the mod first: on Steam use Proton, and for Epic or GOG use Lutris or Heroic Games Launcher. Then install exactly as above. If text in the mod's menus is missing, install the Microsoft Arial font.
 
 ![Extracting the zip into the game folder on Linux](images/srmp-install-big-linux.jpg)
 
@@ -46,7 +46,7 @@ The tested route is the Windows version of the game under Whisky, which runs Win
 2. Install Steam inside Whisky, then install Slime Rancher from that Steam.
 3. Make sure the game runs, then install the mod as above. Copy and paste the zip into the game folder; dragging files in may not work.
 
-If the text in the SRMP window is missing, install the Microsoft Arial font inside Whisky.
+If text in the mod's menus is missing, install the Microsoft Arial font inside Whisky.
 
 ## Uninstalling
 
