@@ -3,6 +3,7 @@ What calm-coop changes compared with SRMP 1525, the version it was forked from.
 * When the guest quits, the host's world stays intact. Before, the host deleted every slime and object.
 * Slimes make plorts when the other player feeds them. Before, the food was eaten and nothing came out.
 * Both players see a slime eat: the bite, the chomp face, the chomp sound, digesting and the plort sound. Slime faces such as alarm and wince match on both screens. Before, the other player saw only a puff of particles.
+* Both players see a slime's mood: the hungry face while it chases food, a hunter's cloak with its sound, a rock slime rolling and a slime wiggling before a pounce. A slime that turns feral gets one aura. Before, it could get a second that never went away.
 * Drones no longer get stuck or freeze in mid-air. Only the drone's owner runs it, and a watchdog restarts a drone that stalls.
 * Personal and plot upgrades are re-sent every one to two minutes, so an upgrade lost to a dropped packet arrives later.
 * Gordos eat food that nobody owns.
